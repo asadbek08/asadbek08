@@ -1,0 +1,78 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 45) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 245) rotate(20) scale(300 160)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="1200" height="260" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <rect x="0.5" y="0.5" width="1199" height="259" rx="15.5" stroke="#334155" stroke-opacity="0.65"/>
+
+    <!-- Top accent bar -->
+    <rect x="56" y="46" width="64" height="4" rx="2" fill="url(#accent)"/>
+
+    <!-- Status pill (top right) -->
+    <rect x="956" y="38" width="188" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#334155"/>
+    <circle cx="976" cy="54" r="4.5" fill="#10B981"/>
+    <text x="990" y="59" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.03em">TURIN, ITALY  •  CET</text>
+
+    <!-- Main Name -->
+    <text x="56" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.02em">Asadbek Iskandarov</text>
+
+    <!-- Role Headline -->
+    <text x="56" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">AI Software Engineer  —  LLMs, Agents, RAG &amp; Full-Stack Systems</text>
+
+    <!-- Focus Pills -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="56" y="182" width="154" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="133" y="203" text-anchor="middle" fill="#E2E8F0">Applied AI &amp; LLMs</text>
+
+      <rect x="222" y="182" width="166" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="305" y="203" text-anchor="middle" fill="#E2E8F0">Python &amp; TypeScript</text>
+
+      <rect x="400" y="182" width="190" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="495" y="203" text-anchor="middle" fill="#E2E8F0">FastAPI • Next.js • Azure</text>
+
+      <rect x="602" y="182" width="188" height="32" rx="8" fill="#1E293B" stroke="#334155"/>
+      <text x="696" y="203" text-anchor="middle" fill="#E2E8F0">Politecnico di Torino</text>
+    </g>
+
+    <!-- Subtle decorative code/node motif on right -->
+    <g opacity="0.88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      <rect x="860" y="102" width="284" height="112" rx="10" fill="#020617" fill-opacity="0.72" stroke="#1E293B"/>
+      <circle cx="878" cy="120" r="4" fill="#475569"/>
+      <circle cx="892" cy="120" r="4" fill="#475569"/>
+      <circle cx="906" cy="120" r="4" fill="#475569"/>
+      <text x="878" y="146" fill="#64748B">focus:</text>
+      <text x="932" y="146" fill="#38BDF8">"production-ai"</text>
+      <text x="878" y="168" fill="#64748B">stack:</text>
+      <text x="932" y="168" fill="#E2E8F0">["Python", "TS", "K8s"]</text>
+      <text x="878" y="190" fill="#64748B">open:</text>
+      <text x="932" y="190" fill="#34D399">"AI / ML Engineering"</text>
+    </g>
+  </g>
+</svg>
