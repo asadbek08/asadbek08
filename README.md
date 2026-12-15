@@ -1,56 +1,67 @@
-# Asadbek Iskandarov
+<p align="center">
+  <img src="assets/header.svg" alt="Asadbek Iskandarov — AI & Machine Learning Engineer" width="100%" />
+</p>
 
-**AI & Machine Learning Engineer** · Turin, Italy · Politecnico di Torino (`B.Sc. Computer Engineering`)
-
-> Designing and shipping production LLM pipelines, multimodal RAG systems, autonomous browser/API agents, and full-stack software in `Python` and `TypeScript`.
-
-[LinkedIn](https://www.linkedin.com/in/asadbek-iskandarov) · [Email](mailto:asad19990826@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/asadbek-iskandarov"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/asadbek08/job-agent"><strong>Job Agent</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://jethr-calculator-asadbek-one.vercel.app"><strong>Salary Calculator (Live)</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:asad19990826@gmail.com"><strong>Email</strong></a>
+</p>
 
 ---
 
-## Experience
+### Featured Projects
+
+<p align="center">
+  <a href="https://github.com/asadbek08/job-agent">
+    <img src="assets/card-job-agent.svg" width="49%" alt="Job Agent — Open Source AI Job Application Pipeline" />
+  </a>
+  <a href="https://github.com/asadbek08/jethr-calculator-asadbek">
+    <img src="assets/card-salary-calc.svg" width="49%" alt="Italian Net Salary Calculator" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Job Agent:</strong> <a href="https://github.com/asadbek08/job-agent">Repository</a> · <a href="https://github.com/asadbek08/job-agent/blob/main/docs/demo/onboarding.mp4">60s Onboarding Demo</a>
+    &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+    <strong>Net Salary Calculator:</strong> <a href="https://github.com/asadbek08/jethr-calculator-asadbek">Repository</a> · <a href="https://jethr-calculator-asadbek-one.vercel.app">Live Demo</a>
+  </sub>
+</p>
+
+---
+
+### Experience
 
 **AI Engineer — METACASA** · `Jan 2026 – Present` · *Bologna, Italy (Remote)*
-- Built generative AI real-estate media pipelines (`Python`, `FastAPI`, `Google Gemini`) turning property photos and floor plans into enhanced imagery, virtual staging, and video walkthroughs.
-- Developed JWT-authenticated backend APIs (`Laravel`, `Python`) connecting a live AI customer support assistant to agency accounts, alongside a tenant analytics dashboard and automated lead-capture workflows.
-- Delivered full-stack platform features (`Vue/Nuxt`, `MySQL`, `Stripe`, `Playwright` E2E) deployed on `Docker` and `Kubernetes`.
+- Built generative AI real-estate media pipelines (`Python`, `FastAPI`, `Google Gemini`) for property photo enhancement, virtual staging, and automated video walkthroughs.
+- Developed JWT-authenticated backend APIs (`Laravel`, `Python`) connecting a live AI customer support assistant to agency accounts, alongside a tenant analytics dashboard and automated lead capture.
+- Shipped full-stack features (`Vue/Nuxt`, `MySQL`, `Stripe`, `Playwright` E2E) deployed on `Docker` and `Kubernetes`.
 
 **AI Engineer — Sapienta AI** · `Mar 2025 – Jan 2026` · *Assisi, Italy*
-- Built automated `Microsoft Azure` LLM document pipelines processing `50 GB/month` of unstructured business data at `98%` extraction accuracy.
-- Developed and launched a conversational multimodal RAG assistant (`Python`, `LangChain`) across web and mobile apps, cutting customer query resolution time by `40%`.
+- Built automated `Microsoft Azure` LLM document pipelines processing `50 GB/month` at `98%` extraction accuracy.
+- Launched a conversational multimodal RAG assistant (`Python`, `LangChain`) across web and mobile, reducing customer query resolution time by `40%`.
 
 **AI Specialist — DRAFT (Politecnico di Torino)** · `Nov 2024 – May 2025` · *Turin, Italy*
-- Collaborated with a 10-person robotics team on real-time autonomous drone navigation in `Python`, improving path planning with deep reinforcement learning to cut obstacle-avoidance latency by `1.5s`.
+- Built real-time autonomous drone navigation software in `Python` with a 10-person team, cutting obstacle-avoidance latency by `1.5s` using deep reinforcement learning.
 
 **Data Scientist Intern — Talent Acquisition Partners** · `Oct 2024 – Dec 2024`
-- Built a `Python` NLP candidate-matching engine screening `30,000+` resumes (`+40%` match accuracy) and webhook automations syncing `1,000+` records with HubSpot CRM (`20+ hrs/week` saved).
+- Built a `Python` NLP resume-matching system over `30,000+` CVs (`+40%` match accuracy) and automated HubSpot CRM webhooks saving `20+ hrs/week`.
 
 ---
 
-## Selected Projects
+### Technical Stack
 
-### [`job-agent`](https://github.com/asadbek08/job-agent) — Autonomous Job Application & Outcome Pipeline
-> End-to-end open-source job application agent running on a 100% free stack.
-
-- Automates LinkedIn Easy Apply and 9 EU/Italian ATS portals (`InRecruiting`, `Ashby`, `Greenhouse`, `Avature`, `Phenom`, `Recruitee`, `Lever`, `Factorial`, `Teamtailor`).
-- Includes LLM fit scoring and job summarization, 1-click CV PDF auto-fill, verified 1-page `LaTeX` CV tailoring, read-only Gmail outcome tracking, Google Sheets / Excel BI dashboards, and a local `FastAPI` control center.
-- **Stack:** `Python` · `Playwright` · `FastAPI` · `SQLite` · `OpenRouter` · `Google OAuth2`
-- **Links:** [Repository](https://github.com/asadbek08/job-agent) · [60s Onboarding Demo](https://github.com/asadbek08/job-agent/blob/main/docs/demo/onboarding.mp4)
-
-### [`jethr-calculator-asadbek`](https://github.com/asadbek08/jethr-calculator-asadbek) — Italian Net Salary Calculator
-> Modern Italian payroll calculator (`RAL` → net salary) with clean domain separation.
-
-- Isolated IRPEF & INPS tax calculation engine, custom Italian/English i18n, light/dark themes, and `Docker Compose` deployment.
-- **Stack:** `TypeScript` · `Next.js` · `Tailwind CSS` · `Shadcn UI` · `Docker`
-- **Links:** [Repository](https://github.com/asadbek08/jethr-calculator-asadbek) · [Live Demo](https://jethr-calculator-asadbek-one.vercel.app)
+<p align="center">
+  <img src="assets/stack.svg" alt="Technical Stack" width="100%" />
+</p>
 
 ---
 
-## Technical Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **AI & ML** | `LLMs (OpenAI, Gemini, OpenRouter)` · `LangChain` · `RAG` · `NLP` · `Deep RL` · `PyTorch` · `TensorFlow` · `MLOps` |
-| **Languages** | `Python` · `TypeScript` · `JavaScript` · `SQL` · `PHP` |
-| **Web & Data** | `FastAPI` · `Pydantic` · `Next.js` · `React` · `Vue/Nuxt` · `Laravel` · `Node.js` · `PostgreSQL` · `MySQL` · `SQLite` |
-| **Infrastructure** | `Docker` · `Kubernetes` · `Microsoft Azure` · `Linux` · `Playwright` · `Pytest` · `Git` · `Google APIs` |
+<p align="center">
+  <sub>Always happy to connect about AI/ML engineering, open-source tools, or new opportunities — reach out on <a href="https://www.linkedin.com/in/asadbek-iskandarov">LinkedIn</a> or via <a href="mailto:asad19990826@gmail.com">email</a>.</sub>
+</p>
