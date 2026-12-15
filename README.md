@@ -17,12 +17,7 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/asadbek08/job-agent">
-    <img src="assets/card-job-agent.svg" width="49%" alt="Job Agent — Open Source AI Job Application Pipeline" />
-  </a>
-  <a href="https://github.com/asadbek08/jethr-calculator-asadbek">
-    <img src="assets/card-salary-calc.svg" width="49%" alt="Italian Net Salary Calculator" />
-  </a>
+  <a href="https://github.com/asadbek08/job-agent"><img src="assets/card-job-agent.svg" width="49%" alt="Job Agent — Open Source AI Job Application Pipeline" /></a>&nbsp;<a href="https://github.com/asadbek08/jethr-calculator-asadbek"><img src="assets/card-salary-calc.svg" width="49%" alt="Italian Net Salary Calculator" /></a>
 </p>
 
 <p align="center">
