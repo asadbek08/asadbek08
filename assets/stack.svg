@@ -1,0 +1,62 @@
+<svg width="1200" height="216" viewBox="0 0 1200 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1200" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="sclip"><rect width="1200" height="216" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#sclip)">
+    <rect width="1200" height="216" fill="url(#sbg)"/>
+    <rect x="0.5" y="0.5" width="1199" height="215" rx="13.5" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Column dividers -->
+    <line x1="300" y1="22" x2="300" y2="194" stroke="#1E293B"/>
+    <line x1="600" y1="22" x2="600" y2="194" stroke="#1E293B"/>
+    <line x1="900" y1="22" x2="900" y2="194" stroke="#1E293B"/>
+
+    <!-- Col 1: LLMs & Agents -->
+    <circle cx="32" cy="38" r="4.5" fill="#38BDF8"/>
+    <text x="46" y="42.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.03em">LLMS &amp; AGENTS</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#CBD5E1">
+      <text x="28" y="76">•  LangChain &amp; RAG Pipelines</text>
+      <text x="28" y="102">•  OpenAI / Gemini / OpenRouter</text>
+      <text x="28" y="128">•  Agentic Tool &amp; Browser Loops</text>
+      <text x="28" y="154">•  Prompt &amp; Structured Eval</text>
+      <text x="28" y="180">•  Multimodal Document AI</text>
+    </g>
+
+    <!-- Col 2: Machine Learning -->
+    <circle cx="332" cy="38" r="4.5" fill="#818CF8"/>
+    <text x="346" y="42.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.03em">MACHINE LEARNING</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#CBD5E1">
+      <text x="328" y="76">•  Python / NumPy / Pandas</text>
+      <text x="328" y="102">•  PyTorch &amp; TensorFlow</text>
+      <text x="328" y="128">•  NLP &amp; Semantic Retrieval</text>
+      <text x="328" y="154">•  Deep Reinforcement Learning</text>
+      <text x="328" y="180">•  Vector DBs &amp; MLOps</text>
+    </g>
+
+    <!-- Col 3: Full-Stack & APIs -->
+    <circle cx="632" cy="38" r="4.5" fill="#34D399"/>
+    <text x="646" y="42.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.03em">FULL-STACK &amp; APIS</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#CBD5E1">
+      <text x="628" y="76">•  FastAPI &amp; Pydantic</text>
+      <text x="628" y="102">•  TypeScript / Next.js / React</text>
+      <text x="628" y="128">•  Node.js / Tailwind / Shadcn</text>
+      <text x="628" y="154">•  PostgreSQL &amp; SQLite</text>
+      <text x="628" y="180">•  REST APIs &amp; Webhooks</text>
+    </g>
+
+    <!-- Col 4: Cloud & Automation -->
+    <circle cx="932" cy="38" r="4.5" fill="#F59E0B"/>
+    <text x="946" y="42.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.03em">INFRA &amp; AUTOMATION</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#CBD5E1">
+      <text x="928" y="76">•  Docker &amp; Kubernetes</text>
+      <text x="928" y="102">•  Microsoft Azure &amp; Linux</text>
+      <text x="928" y="128">•  Playwright &amp; Pytest E2E</text>
+      <text x="928" y="154">•  Google OAuth2 / APIs</text>
+      <text x="928" y="180">•  CI/CD &amp; Cron Pipelines</text>
+    </g>
+  </g>
+</svg>

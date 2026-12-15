@@ -1,0 +1,51 @@
+<svg width="588" height="248" viewBox="0 0 588 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c1bg" x1="0" y1="0" x2="588" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="c1top" x1="0" y1="0" x2="588" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="c1clip"><rect width="588" height="248" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c1clip)">
+    <rect width="588" height="248" fill="url(#c1bg)"/>
+    <rect x="0" y="0" width="588" height="3.5" fill="url(#c1top)"/>
+    <rect x="0.5" y="0.5" width="587" height="247" rx="13.5" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Top badge row -->
+    <rect x="26" y="24" width="128" height="24" rx="12" fill="#0EA5E9" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="90" y="39.5" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="0.05em">AI AGENT • OSS</text>
+
+    <text x="562" y="40" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">asadbek08/job-agent</text>
+
+    <!-- Title -->
+    <text x="26" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.02em">Job Agent</text>
+
+    <!-- Description -->
+    <text x="26" y="114" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="400">Autonomous LinkedIn &amp; 9 EU/Italian ATS job application pipeline</text>
+    <text x="26" y="135" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="400">AI fit scoring • 1-click CV PDF auto-fill • 1-page LaTeX CV tailoring •</text>
+    <text x="26" y="155" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="400">Read-only Gmail outcome tracking • Google Sheets BI &amp; local Web UI</text>
+
+    <!-- Tech pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
+      <rect x="26"  y="176" width="68" height="24" rx="6" fill="#1E293B" stroke="#334155"/>
+      <text x="60"  y="192" text-anchor="middle" fill="#E2E8F0">Python</text>
+      <rect x="102" y="176" width="92" height="24" rx="6" fill="#1E293B" stroke="#334155"/>
+      <text x="148" y="192" text-anchor="middle" fill="#E2E8F0">Playwright</text>
+      <rect x="202" y="176" width="76" height="24" rx="6" fill="#1E293B" stroke="#334155"/>
+      <text x="240" y="192" text-anchor="middle" fill="#E2E8F0">FastAPI</text>
+      <rect x="286" y="176" width="54" height="24" rx="6" fill="#1E293B" stroke="#334155"/>
+      <text x="313" y="192" text-anchor="middle" fill="#E2E8F0">LLMs</text>
+      <rect x="348" y="176" width="68" height="24" rx="6" fill="#1E293B" stroke="#334155"/>
+      <text x="382" y="192" text-anchor="middle" fill="#E2E8F0">SQLite</text>
+    </g>
+
+    <!-- Footer CTA -->
+    <line x1="26" y1="214" x2="562" y2="214" stroke="#1E293B"/>
+    <text x="26" y="234" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700">100% Free Stack  •  OpenRouter + OAuth2</text>
+    <text x="562" y="234" text-anchor="end" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700">Explore Repo →</text>
+  </g>
+</svg>
