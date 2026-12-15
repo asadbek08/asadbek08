@@ -1,42 +1,38 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Asadbek Iskandarov — AI & Machine Learning Engineer" width="100%" />
-</p>
+## Asadbek Iskandarov
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/asadbek-iskandarov"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/asadbek08/job-agent"><strong>Job Agent (OSS)</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://jethr-calculator-asadbek-one.vercel.app"><strong>Net Salary Calculator (Live)</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:asad19990826@gmail.com"><strong>Email</strong></a>
-</p>
+**AI & Machine Learning Engineer** · Turin, Italy · Politecnico di Torino (B.Sc. Computer Engineering)
+
+I build production LLM pipelines, applied ML systems, and full-stack software in Python and TypeScript. My focus is on reliable AI tooling—structured extraction, retrieval-augmented generation, browser/API automation, and clean web interfaces.
 
 ---
 
-### Featured Projects
+### Selected Projects
 
-<p align="center">
-  <a href="https://github.com/asadbek08/job-agent">
-    <img src="assets/card-job-agent.svg" width="49%" alt="Job Agent — Autonomous AI Job Application Pipeline" />
-  </a>
-  <a href="https://github.com/asadbek08/jethr-calculator-asadbek">
-    <img src="assets/card-salary-calc.svg" width="49%" alt="Italian Net Salary Calculator" />
-  </a>
-</p>
+#### [job-agent](https://github.com/asadbek08/job-agent) — Autonomous Job Application & Outcome Pipeline
+*Python · Playwright · FastAPI · SQLite · OpenRouter · Google OAuth2*
 
-<p align="center">
-  <sub>
-    <strong>Job Agent:</strong> <a href="https://github.com/asadbek08/job-agent">Repository</a> · <a href="https://github.com/asadbek08/job-agent/blob/main/docs/demo/onboarding.mp4">60s Onboarding Demo</a>
-    &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-    <strong>Net Salary Calculator:</strong> <a href="https://github.com/asadbek08/jethr-calculator-asadbek">Repository</a> · <a href="https://jethr-calculator-asadbek-one.vercel.app">Live App</a>
-  </sub>
-</p>
+End-to-end open-source pipeline for LinkedIn Easy Apply and 9 European/Italian ATS portals (InRecruiting, Ashby, Greenhouse, Avature, Phenom, Recruitee, Lever, Factorial, Teamtailor). Includes LLM fit scoring and job summarization, 1-click CV PDF parsing and profile auto-fill, 1-page LaTeX CV tailoring constrained to verified facts, read-only Gmail outcome classification, Google Sheets / Excel tracking, and a local FastAPI web dashboard.
+
+[Repository](https://github.com/asadbek08/job-agent) · [Onboarding Demo (60s)](https://github.com/asadbek08/job-agent/blob/main/docs/demo/onboarding.mp4)
+
+#### [jethr-calculator-asadbek](https://github.com/asadbek08/jethr-calculator-asadbek) — Italian Net Salary Calculator
+*TypeScript · Next.js · Tailwind CSS · Shadcn UI · Docker*
+
+Responsive Italian payroll calculator (`RAL` to net salary) built with an isolated tax/payroll domain layer (IRPEF & INPS), custom Italian/English internationalization, light/dark themes, and Docker Compose deployment.
+
+[Repository](https://github.com/asadbek08/jethr-calculator-asadbek) · [Live Demo](https://jethr-calculator-asadbek-one.vercel.app)
 
 ---
 
-### AI, ML & Engineering Stack
+### Technical Stack
 
-<p align="center">
-  <img src="assets/stack.svg" alt="AI, ML & Engineering Stack" width="100%" />
-</p>
+- **AI & ML:** LLMs (OpenAI, Gemini, OpenRouter), LangChain, RAG, NLP, Deep Reinforcement Learning, PyTorch, TensorFlow, Structured Evaluation, MLOps
+- **Languages:** Python, TypeScript, JavaScript, SQL, PHP
+- **Backend & Web:** FastAPI, Pydantic, Next.js, React, Node.js, Tailwind CSS, PostgreSQL, SQLite
+- **Infrastructure & Automation:** Docker, Kubernetes, Microsoft Azure, Linux, Playwright, Pytest, Git, Google APIs
+
+---
+
+### Links
+
+[LinkedIn](https://www.linkedin.com/in/asadbek-iskandarov) · [Email](mailto:asad19990826@gmail.com)
